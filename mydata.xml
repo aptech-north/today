@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<university>
+    <student>
+        <id>101</id>
+        <name>Ali Khan</name>
+        <course>
+            <code>CS101</code>
+            <title>Introduction to Computer Science</title>
+            <creditHours>3</creditHours>
+        </course>
+        <age>20</age>
+    </student>
+
+    <student>
+        <id>102</id>
+        <name>Sara Ahmed</name>
+        <course>
+            <code>MATH201</code>
+            <title>Linear Algebra</title>
+            <creditHours>4</creditHours>
+        </course>
+        <age>22</age>
+    </student>
+
+    <student>
+        <id>103</id>
+        <name>Usman Malik</name>
+        <course>
+            <code>ENG301</code>
+            <title>Business Communication</title>
+            <creditHours>2</creditHours>
+        </course>
+        <age>21</age>
+    </student>
+</university>
